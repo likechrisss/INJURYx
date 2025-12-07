@@ -1,0 +1,18 @@
+
+artifacts_dir: models/artifacts
+data:
+  features_path: 1_datasets/processed/season_features.parquet
+  labels_col: label
+  id_cols: [player_id, season]
+model:
+  features: [prior_games, prior_minutes, prior_usage, prior_days_missed, b2b_games, games_3in4, games_5in7, travel_miles_sum]
+  gbm:
+    learning_rate: 0.05
+    num_leaves: 31
+    feature_fraction: 0.8
+    bagging_fraction: 0.8
+    bagging_freq: 1
+evaluation:
+  n_splits: 5
+  random_state: 42
+  rolling_min_train: 3

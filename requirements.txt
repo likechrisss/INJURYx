@@ -1,0 +1,16 @@
+
+pandas
+numpy
+pyarrow
+scikit-learn
+lightgbm
+matplotlib
+tqdm
+requests
+beautifulsoup4
+lxml
+python-dotenv
+joblib
+pyyaml
+nba_api
+rapidfuzz>=3.8
