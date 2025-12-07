@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/InjuryX_cover.jpg" alt="INJURYx Cover" width="850">
+</p>
+
 # 🏀 **INJURYx**  
 
 ## Short-Term Injury Risk Prediction in the NBA
@@ -21,6 +25,7 @@ MIT Emerging Talent — Cohort 6
 🔗 GitHub: <https://github.com/likechrisss>  
 
 ---
+
 ## 🎯 **Project Focus**
 
 | Category | Details |
@@ -38,6 +43,7 @@ MIT Emerging Talent — Cohort 6
 ## 🔍 **Project Overview**
 
 ### **Why This Problem Matters**
+
 Injuries shape careers, influence playoff outcomes, and impact team success.  
 NBA organizations rely on private biometrics and medical data — but none of this is public.
 
@@ -57,6 +63,7 @@ This leads to the central question:
 ## 🧠 **Project Goals**
 
 ### **1. Dataset Construction (2016–2025)**  
+
 Capturing:
 
 - Back-to-back games (B2B)  
@@ -69,6 +76,7 @@ Capturing:
 ---
 
 ### **2. Baseline Modeling**
+
 - XGBoost per-game models  
 - Position-specific variants  
 - Interaction features (workload × travel × injury history)
@@ -76,6 +84,7 @@ Capturing:
 ---
 
 ### **3. Model Evaluation**
+
 - AUC  
 - Precision · Recall · F1  
 - Balanced accuracy  
@@ -84,6 +93,7 @@ Capturing:
 ---
 
 ### **4. Calibration**
+
 - Platt scaling  
 - Isotonic regression  
 - Brier score comparison  
@@ -92,6 +102,7 @@ Capturing:
 ---
 
 ### **5. Threshold Optimization**
+
 - Threshold sweeps  
 - Cost-weighted strategies (FN > FP)  
 - Stakeholder-specific cutoffs  
@@ -99,6 +110,7 @@ Capturing:
 ---
 
 ### **6. Ethical Considerations**
+
 - Injury prediction ≠ diagnosis  
 - Communicate uncertainty clearly  
 - Prevent misuse in contract or player valuation contexts  
@@ -140,6 +152,17 @@ These documents form the **conceptual framework** supporting the capstone projec
 
 ---
 
+## **Milestones**
+
+| Milestone | Description                                  | Status        |
+|-----------|----------------------------------------------|---------------|
+| **0**     | Repo Setup + Domain Study                    | ✅ Complete   |
+| **1**     | Problem Statement + Research Question        | ✅ Complete   |
+| **2**     | Data Collection + Modeling Strategy          | 🟡 In Progress |
+| **3**     | Data Analysis + Non-Technical Summary        | 🟡 In Progress |
+| **4**     | Communication Strategy + Public Artifact     | ⏳ Upcoming   |
+| **5**     | Final Presentation (2.5 minutes)             | ⏳ Upcoming   |
+
 ## 📁 **Repository Structure**
 
 ```text
@@ -154,19 +177,9 @@ These documents form the **conceptual framework** supporting the capstone projec
 ├── 4_data_analysis/              - Baselines, calibration, thresholding
 ├── 5_communication_strategy/     - Visuals, drafts, narratives
 └── 6_final_presentation/         - Capstone slides & video
+---
 
-## 🛠️ Milestones (MIT Emerging Talent — Capstone Requirements)
-
-| Milestone | Description                                  | Status        |
-|-----------|----------------------------------------------|---------------|
-| **0**     | Repo Setup + Domain Study                    | ✅ Complete   |
-| **1**     | Problem Statement + Research Question        | ✅ Complete   |
-| **2**     | Data Collection + Modeling Strategy          | 🟡 In Progress |
-| **3**     | Data Analysis + Non-Technical Summary        | 🟡 In Progress |
-| **4**     | Communication Strategy + Public Artifact     | ⏳ Upcoming   |
-| **5**     | Final Presentation (2.5 minutes)             | ⏳ Upcoming   |
-
-## 📢 Public-Facing Artifact
+## 📢 **Public-Facing Artifact**
 
 This repository fulfills the MIT Emerging Talent Capstone requirement for a **public-facing artifact**. It serves as:
 
